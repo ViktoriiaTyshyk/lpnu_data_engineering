@@ -1,0 +1,5 @@
+query,csv_s,parquet_s,speedup
+Q1: SUM(amount),0.4836,0.0336,14.3905
+Q2: AVG(amount) GROUP BY category,0.6673,0.1209,5.5203
+Q3: фільтр + SUM GROUP BY country,0.8381,0.0904,9.2689
+Q4: читання всіх стовпців,1.5574,0.0909,17.1317

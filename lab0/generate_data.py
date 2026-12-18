@@ -10,7 +10,7 @@ from config import DB_CONFIG
 N_AUTHORS = 30
 N_BOOKS = 200
 N_CUSTOMERS = 500
-N_ORDERS = 5000
+N_ORDERS = 100000
 
 CATEGORIES = ["Fiction", "Mystery", "History", "Science", "Romance",
               "Fantasy", "Biography", "Programming"]

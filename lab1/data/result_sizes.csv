@@ -1,0 +1,6 @@
+format,size_mb,write_s,ratio_vs_csv
+CSV,74.835,,1.0
+Parquet (none),22.632,0.795,3.307
+Parquet (snappy),17.217,0.862,4.347
+Parquet (gzip),12.593,14.627,5.943
+Parquet (zstd),12.926,0.503,5.79
